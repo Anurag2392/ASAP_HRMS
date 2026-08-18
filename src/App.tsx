@@ -41,6 +41,7 @@ import { Documents } from './components/Documents';
 import { SystemAdmin } from './components/SystemAdmin';
 import { Login } from './components/Login';
 import { workingDays, daysInMonth, getAutoAttendanceForEmp, weeklyOffs, getMergedHols } from './utils/salary';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const [currentUser, setCurrentUser] = useState<User | null>(null);
@@ -1070,6 +1071,7 @@ export default function App() {
           {currentTab === 'ai-tools' && <AITools />}
         </main>
       </div>
+      <Analytics />
     </div>
   );
 }
