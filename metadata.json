@@ -1,0 +1,8 @@
+{
+  "name": "Remix ASAP HR Studio",
+  "description": "Professional HR Management System \u0026 Payroll Platform for Way2Class \u0026 ASAP Learning with Attendance, Leaves, Hiring Pipeline, Payslips, and Gemini AI Tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
